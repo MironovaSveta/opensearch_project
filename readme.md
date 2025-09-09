@@ -2,25 +2,20 @@
 
 docker compose up -d --build
 
-Swagger
-http://localhost:8000/docs
+Swagger :8000/docs
 
 # Monitoring
 
 Example:
 
 curl -X 'GET' \
-  'http://localhost:8000/metrics/' \
+  'http://example.com:8000/metrics/' \
   -H 'accept: application/json'
 
 Code 200
 Response body
 Download
-# HELP opensearch_up OpenSearch reachable (1=up,0=down)
-# TYPE opensearch_up gauge
 opensearch_up 1.0
-# HELP opensearch_index_exists Index documents exists (1=yes,0=no)
-# TYPE opensearch_index_exists gauge
 opensearch_index_exists 1.0
 
 # Linter, unit and integration testing
